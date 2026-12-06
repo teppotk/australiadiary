@@ -1,0 +1,141 @@
+{
+ "_note": "Photos damaged on the 2004 DVD (bottom part lost: black, grey or green fill). keep_top = share of the height kept from the top; hide = left out of the site. Found by eye in Dec 2026; add more here and re-run scripts/process_photos.py. Where the small 2004 web version survived intact (31 photos), it is in restored_2004/ and replaces the damaged one; keep_top/hide then no longer apply.",
+ "104_0431": {
+  "keep_top": 0.48
+ },
+ "104_0456": {
+  "keep_top": 0.53
+ },
+ "113_1366": {
+  "keep_top": 0.51
+ },
+ "113_1383": {
+  "keep_top": 0.26
+ },
+ "114_1466": {
+  "keep_top": 0.44
+ },
+ "114_1476": {
+  "keep_top": 0.44
+ },
+ "114_1479": {
+  "keep_top": 0.91
+ },
+ "117_1764": {
+  "keep_top": 0.4
+ },
+ "125_2512": {
+  "keep_top": 0.5
+ },
+ "132_3264": {
+  "hide": true
+ },
+ "133_3308": {
+  "keep_top": 0.4
+ },
+ "133_3334": {
+  "hide": true
+ },
+ "134_3464": {
+  "hide": true
+ },
+ "135_3510": {
+  "hide": true
+ },
+ "135_3520": {
+  "keep_top": 0.71
+ },
+ "135_3545": {
+  "keep_top": 0.81
+ },
+ "135_3554": {
+  "keep_top": 0.54
+ },
+ "135_3570": {
+  "keep_top": 0.72
+ },
+ "135_3596": {
+  "keep_top": 0.32
+ },
+ "136_3613": {
+  "keep_top": 0.74
+ },
+ "137_3755": {
+  "keep_top": 0.73
+ },
+ "147_4776": {
+  "keep_top": 0.64
+ },
+ "152_5248": {
+  "keep_top": 0.66
+ },
+ "152_5249": {
+  "keep_top": 0.28
+ },
+ "153_5322": {
+  "keep_top": 0.4
+ },
+ "154_5419": {
+  "keep_top": 0.3
+ },
+ "154_5453": {
+  "keep_top": 0.52
+ },
+ "154_5495": {
+  "keep_top": 0.78
+ },
+ "155_5501": {
+  "keep_top": 0.77
+ },
+ "155_5507": {
+  "keep_top": 0.42
+ },
+ "155_5508": {
+  "keep_top": 0.65
+ },
+ "155_5526": {
+  "keep_top": 0.29
+ },
+ "DSC01722": {
+  "keep_top": 0.33
+ },
+ "DSC01725": {
+  "keep_top": 0.26
+ },
+ "DSC01854": {
+  "keep_top": 0.91
+ },
+ "DSC02770": {
+  "keep_top": 0.75
+ },
+ "DSC02772": {
+  "keep_top": 0.45
+ },
+ "DSC02806": {
+  "keep_top": 0.33
+ },
+ "DSC02807": {
+  "keep_top": 0.5
+ },
+ "DSC02809": {
+  "keep_top": 0.25
+ },
+ "DSC02813": {
+  "hide": true
+ },
+ "DSC02814": {
+  "keep_top": 0.7
+ },
+ "DSC03281": {
+  "keep_top": 0.48
+ },
+ "DSC03282": {
+  "keep_top": 0.47
+ },
+ "DSC03283": {
+  "hide": true
+ },
+ "DSC03284": {
+  "keep_top": 0.66
+ }
+}
