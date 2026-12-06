@@ -312,11 +312,16 @@ def build_index(days, by_day, media_by_day, day_data, entries):
 
     n_photos = sum(len(v) for v in media_by_day.values())
     lede = ("Five months as an exchange student in Melbourne in 2004: the diary as it was written "
-            "then (in Finnish), with the photos from both cameras and the daily mood, stress, beer and coffee log.")
+            "then, with the photos from both cameras and the daily mood, stress, beer and coffee log.")
     body = f"""{head(f'{SITE} · Australia 2004')}{header('diary', compact=False)}
 <main class="container">
   <div class="page-intro"><p class="eyebrow">Diary</p>
     <p class="page-intro-meta">{plural(len(entries), 'entry', 'entries')} · {n_photos:,} photos &amp; videos</p></div>
+  <div class="lang-card">
+    <p class="lang-card-text"><span lang="en">Written in Finnish in 2004, now also in English.</span>
+      <span lang="fi">Kirjoitettu suomeksi 2004, nyt myös englanniksi.</span></p>
+    <div class="lang-card-pick"><span>Read the diary in</span>{lang_switch('is-large')}</div>
+  </div>
   <p class="lede">{lede}</p>
   {soundtrack()}
   {stats_teaser(day_data)}
@@ -375,7 +380,7 @@ def build_day(d, prev_d, next_d, es, media, data):
     if not es:
         heading, dateline = long_date(d), "No diary entry"
     desc = re.sub(r"<[^>]+>", " ", es[0]["html"])[:180].strip() if es else f"Photos from {long_date(d)}"
-    text_html = (f'<div class="read-in"><span>Diary text</span>{lang_switch()}</div>{entries_html}' if es else "")
+    text_html = (f'<div class="read-in"><span>Read in</span>{lang_switch('is-large')}</div>{entries_html}' if es else "")
     side = bool(es and media)
     # Desktop: photos in a column right of the text, so they can be browsed while reading
     day_body = (f'<div class="day-body"><div class="day-text">{text_html}</div>{photos_html}</div>' if side
